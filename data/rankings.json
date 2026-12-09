@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:10:39.787Z",
+  "generatedAt": "2026-12-09T12:22:42.146Z",
   "categories": {
     "green-bean-specialty": {
       "title": "생두 · 스페셜티",
@@ -24,37 +24,37 @@
             {
               "rank": 3,
               "name": "케냐 AA",
-              "index": 89.4,
+              "index": 80,
               "volume": 2160,
               "delta": 0
             },
             {
               "rank": 4,
-              "name": "에티오피아 예가체프 G1",
-              "index": 0,
+              "name": "콜롬비아 게이샤",
+              "index": 61.5,
               "volume": 250,
-              "delta": 0
+              "delta": 3
             },
             {
               "rank": 5,
-              "name": "코스타리카 따라주 게이샤",
-              "index": 0,
-              "volume": 10,
-              "delta": 0
+              "name": "에티오피아 예가체프 G1",
+              "index": 10,
+              "volume": 250,
+              "delta": -1
             },
             {
               "rank": 6,
-              "name": "르완다 부지제로",
+              "name": "코스타리카 따라주 게이샤",
               "index": 0,
               "volume": 10,
-              "delta": 0
+              "delta": -1
             },
             {
               "rank": 7,
-              "name": "콜롬비아 게이샤",
+              "name": "르완다 부지제로",
               "index": 0,
-              "volume": 250,
-              "delta": 0
+              "volume": 10,
+              "delta": -1
             },
             {
               "rank": 8,
@@ -84,35 +84,35 @@
             {
               "rank": 1,
               "name": "파나마 게이샤",
-              "index": 86.5,
+              "index": 86.7,
               "volume": 3390,
               "delta": 0
             },
             {
               "rank": 2,
-              "name": "콜롬비아 게이샤",
-              "index": 77.3,
-              "volume": 250,
-              "delta": 0
+              "name": "케냐 AA",
+              "index": 69.1,
+              "volume": 2160,
+              "delta": 1
             },
             {
               "rank": 3,
-              "name": "케냐 AA",
-              "index": 67,
-              "volume": 2160,
-              "delta": 0
+              "name": "콜롬비아 게이샤",
+              "index": 65.4,
+              "volume": 250,
+              "delta": -1
             },
             {
               "rank": 4,
               "name": "과테말라 안티구아 SHB",
-              "index": 63.6,
+              "index": 64.1,
               "volume": 190,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "에티오피아 예가체프 G1",
-              "index": 8.2,
+              "index": 8.9,
               "volume": 250,
               "delta": 0
             },
@@ -158,28 +158,28 @@
             {
               "rank": 1,
               "name": "콜롬비아 게이샤",
-              "index": 60.2,
+              "index": 59.9,
               "volume": 250,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "과테말라 안티구아 SHB",
-              "index": 49.2,
+              "index": 53.6,
               "volume": 190,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "인도네시아 만델링 G1",
-              "index": 41.4,
+              "index": 41.1,
               "volume": 100,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "파나마 게이샤",
-              "index": 40.3,
+              "index": 40.6,
               "volume": 3390,
               "delta": 0
             },
@@ -193,7 +193,7 @@
             {
               "rank": 6,
               "name": "케냐 AA",
-              "index": 26,
+              "index": 26.2,
               "volume": 2160,
               "delta": 0
             },
@@ -253,14 +253,14 @@
             {
               "rank": 4,
               "name": "케냐 AA",
-              "index": 32.1,
+              "index": 32,
               "volume": 2160,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "과테말라 안티구아 SHB",
-              "index": 30,
+              "index": 30.4,
               "volume": 190,
               "delta": 0
             },
@@ -319,14 +319,14 @@
             {
               "rank": 2,
               "name": "콜롬비아 수프리모",
-              "index": 51.9,
+              "index": 29,
               "volume": 430,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "브라질 산토스",
-              "index": 18.5,
+              "index": 16.1,
               "volume": 200,
               "delta": 0
             },
@@ -393,21 +393,21 @@
             {
               "rank": 2,
               "name": "베트남 로부스타",
-              "index": 55.4,
+              "index": 62.6,
               "volume": 690,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "콜롬비아 수프리모",
-              "index": 36.9,
+              "index": 38.7,
               "volume": 430,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "브라질 산토스",
-              "index": 15.1,
+              "index": 17.6,
               "volume": 200,
               "delta": 0
             },
@@ -467,7 +467,7 @@
             {
               "rank": 2,
               "name": "베트남 로부스타",
-              "index": 52.4,
+              "index": 52.8,
               "volume": 690,
               "delta": 0
             },
@@ -481,7 +481,7 @@
             {
               "rank": 4,
               "name": "브라질 산토스",
-              "index": 15.9,
+              "index": 15.6,
               "volume": 200,
               "delta": 0
             },
@@ -534,7 +534,7 @@
             {
               "rank": 1,
               "name": "베트남 아라비카",
-              "index": 71.1,
+              "index": 71.9,
               "volume": 50,
               "delta": 0
             },
@@ -628,44 +628,44 @@
             {
               "rank": 3,
               "name": "테라로사 원두",
-              "index": 98.2,
+              "index": 75.9,
               "volume": 4060,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "블루보틀 원두",
-              "index": 48.2,
+              "index": 42,
               "volume": 2100,
               "delta": 0
             },
             {
               "rank": 5,
-              "name": "커피리브레 원두",
-              "index": 26.2,
-              "volume": 1120,
-              "delta": 0
+              "name": "센터커피 원두",
+              "index": 20.4,
+              "volume": 130,
+              "delta": 3
             },
             {
               "rank": 6,
-              "name": "앤트러사이트 원두",
-              "index": 13.2,
-              "volume": 200,
-              "delta": 0
+              "name": "커피리브레 원두",
+              "index": 16.1,
+              "volume": 1120,
+              "delta": -1
             },
             {
               "rank": 7,
               "name": "프릳츠 커피 원두",
-              "index": 7.7,
+              "index": 8.6,
               "volume": 350,
               "delta": 0
             },
             {
               "rank": 8,
-              "name": "센터커피 원두",
+              "name": "앤트러사이트 원두",
               "index": 0,
-              "volume": 130,
-              "delta": 0
+              "volume": 200,
+              "delta": -2
             },
             {
               "rank": 9,
@@ -688,63 +688,63 @@
             {
               "rank": 1,
               "name": "모모스커피 원두",
-              "index": 82.9,
+              "index": 83.7,
               "volume": 4900,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "테라로사 원두",
-              "index": 80,
+              "index": 78.4,
               "volume": 4060,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "나무사이로 원두",
-              "index": 70.4,
+              "index": 76.8,
               "volume": 1350,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "블루보틀 원두",
-              "index": 34.1,
+              "index": 34.3,
               "volume": 2100,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "커피리브레 원두",
-              "index": 16.6,
+              "index": 16.3,
               "volume": 1120,
               "delta": 0
             },
             {
               "rank": 6,
-              "name": "앤트러사이트 원두",
-              "index": 9,
-              "volume": 200,
-              "delta": 0
+              "name": "센터커피 원두",
+              "index": 11.5,
+              "volume": 130,
+              "delta": 2
             },
             {
               "rank": 7,
               "name": "스타벅스 리저브 원두",
-              "index": 8.2,
+              "index": 9.5,
               "volume": 100,
               "delta": 0
             },
             {
               "rank": 8,
-              "name": "센터커피 원두",
-              "index": 7.5,
-              "volume": 130,
-              "delta": 0
+              "name": "앤트러사이트 원두",
+              "index": 9.2,
+              "volume": 200,
+              "delta": -2
             },
             {
               "rank": 9,
               "name": "프릳츠 커피 원두",
-              "index": 5.9,
+              "index": 6,
               "volume": 350,
               "delta": 0
             },
@@ -762,35 +762,35 @@
             {
               "rank": 1,
               "name": "모모스커피 원두",
-              "index": 78.8,
+              "index": 79.5,
               "volume": 4900,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "나무사이로 원두",
-              "index": 66.1,
+              "index": 65.3,
               "volume": 1350,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "테라로사 원두",
-              "index": 61.8,
+              "index": 62.2,
               "volume": 4060,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "블루보틀 원두",
-              "index": 33.1,
+              "index": 33.3,
               "volume": 2100,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "커피리브레 원두",
-              "index": 18,
+              "index": 17.8,
               "volume": 1120,
               "delta": 0
             },
@@ -803,22 +803,22 @@
             },
             {
               "rank": 7,
-              "name": "스타벅스 리저브 원두",
-              "index": 8.2,
-              "volume": 100,
-              "delta": 0
+              "name": "센터커피 원두",
+              "index": 8.6,
+              "volume": 130,
+              "delta": 1
             },
             {
               "rank": 8,
-              "name": "센터커피 원두",
-              "index": 7.8,
-              "volume": 130,
-              "delta": 0
+              "name": "스타벅스 리저브 원두",
+              "index": 8.2,
+              "volume": 100,
+              "delta": -1
             },
             {
               "rank": 9,
               "name": "프릳츠 커피 원두",
-              "index": 5.1,
+              "index": 5.2,
               "volume": 350,
               "delta": 0
             },
@@ -836,7 +836,7 @@
             {
               "rank": 1,
               "name": "모모스커피 원두",
-              "index": 37.1,
+              "index": 37.2,
               "volume": 4900,
               "delta": 0
             },
@@ -930,14 +930,14 @@
             {
               "rank": 3,
               "name": "폴바셋 드립백",
-              "index": 25.3,
+              "index": 47.3,
               "volume": 600,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "커피빈 드립백",
-              "index": 0.6,
+              "index": 1.7,
               "volume": 220,
               "delta": 0
             },
@@ -990,28 +990,28 @@
             {
               "rank": 1,
               "name": "돌체구스토 캡슐",
-              "index": 85.3,
+              "index": 83.2,
               "volume": 23750,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "네스프레소 오리지널 캡슐",
-              "index": 82.3,
+              "index": 78.9,
               "volume": 1960,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "폴바셋 드립백",
-              "index": 23.1,
+              "index": 23.6,
               "volume": 600,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "커피빈 드립백",
-              "index": 0.6,
+              "index": 0.8,
               "volume": 220,
               "delta": 0
             },
@@ -1064,21 +1064,21 @@
             {
               "rank": 1,
               "name": "네스프레소 오리지널 캡슐",
-              "index": 76.9,
+              "index": 76.2,
               "volume": 1960,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "돌체구스토 캡슐",
-              "index": 74.1,
+              "index": 74,
               "volume": 23750,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "폴바셋 드립백",
-              "index": 20.6,
+              "index": 20.8,
               "volume": 600,
               "delta": 0
             },
@@ -1232,42 +1232,42 @@
             {
               "rank": 3,
               "name": "더치커피",
-              "index": 86.4,
+              "index": 80.6,
               "volume": 9120,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "콜드브루",
-              "index": 83.3,
+              "index": 76.3,
               "volume": 12850,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "돌체라떼",
-              "index": 55.2,
+              "index": 63.9,
               "volume": 6510,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "코코넛라떼",
-              "index": 6.9,
+              "index": 5.9,
               "volume": 840,
               "delta": 0
             },
             {
               "rank": 7,
               "name": "흑당라떼",
-              "index": 5.2,
+              "index": 5.4,
               "volume": 480,
               "delta": 0
             },
             {
               "rank": 8,
               "name": "피스타치오 라떼",
-              "index": 1,
+              "index": 4.2,
               "volume": 410,
               "delta": 0
             },
@@ -1292,35 +1292,35 @@
             {
               "rank": 1,
               "name": "디카페인 커피",
-              "index": 84.6,
+              "index": 88.9,
               "volume": 14650,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "아인슈페너",
-              "index": 83.1,
+              "index": 82.1,
               "volume": 13570,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "콜드브루",
-              "index": 75.3,
+              "index": 78.3,
               "volume": 12850,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "더치커피",
-              "index": 63.2,
+              "index": 61.3,
               "volume": 9120,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "돌체라떼",
-              "index": 42.6,
+              "index": 43.9,
               "volume": 6510,
               "delta": 0
             },
@@ -1334,21 +1334,21 @@
             {
               "rank": 7,
               "name": "흑당라떼",
-              "index": 2.7,
+              "index": 3,
               "volume": 480,
               "delta": 0
             },
             {
               "rank": 8,
               "name": "피스타치오 라떼",
-              "index": 2.1,
+              "index": 2.6,
               "volume": 410,
               "delta": 0
             },
             {
               "rank": 9,
               "name": "오트밀크 라떼",
-              "index": 0.9,
+              "index": 1,
               "volume": 90,
               "delta": 0
             },
@@ -1373,28 +1373,28 @@
             {
               "rank": 2,
               "name": "콜드브루",
-              "index": 70.2,
+              "index": 70,
               "volume": 12850,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "아인슈페너",
-              "index": 66.3,
+              "index": 65.6,
               "volume": 13570,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "더치커피",
-              "index": 44.9,
+              "index": 44.8,
               "volume": 9120,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "돌체라떼",
-              "index": 31.4,
+              "index": 31.5,
               "volume": 6510,
               "delta": 0
             },
@@ -1415,7 +1415,7 @@
             {
               "rank": 8,
               "name": "피스타치오 라떼",
-              "index": 1.9,
+              "index": 2,
               "volume": 410,
               "delta": 0
             },
@@ -1440,7 +1440,7 @@
             {
               "rank": 1,
               "name": "아인슈페너",
-              "index": 32.1,
+              "index": 32,
               "volume": 13570,
               "delta": 0
             },
@@ -1526,38 +1526,38 @@
             },
             {
               "rank": 2,
-              "name": "커피 아틀라스",
-              "index": 100,
-              "volume": 130,
-              "delta": 0
+              "name": "커피 과학",
+              "index": 94.7,
+              "volume": 270,
+              "delta": 1
             },
             {
               "rank": 3,
-              "name": "커피 과학",
-              "index": 68.8,
-              "volume": 270,
-              "delta": 0
+              "name": "커피 인사이드",
+              "index": 31.6,
+              "volume": 160,
+              "delta": 1
             },
             {
               "rank": 4,
-              "name": "커피 인사이드",
-              "index": 0,
-              "volume": 160,
-              "delta": 0
-            },
-            {
-              "rank": 5,
               "name": "커피 공부",
               "index": 0,
               "volume": 80,
-              "delta": 0
+              "delta": 1
             },
             {
-              "rank": 6,
+              "rank": 5,
               "name": "스페셜티 커피 대백과",
               "index": 0,
               "volume": 10,
-              "delta": 0
+              "delta": 1
+            },
+            {
+              "rank": 6,
+              "name": "커피 아틀라스",
+              "index": 0,
+              "volume": 130,
+              "delta": -4
             },
             {
               "rank": 7,
@@ -1601,21 +1601,21 @@
             {
               "rank": 2,
               "name": "커피 로스팅",
-              "index": 74.4,
+              "index": 82.7,
               "volume": 590,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "커피 과학",
-              "index": 46.3,
+              "index": 58.9,
               "volume": 270,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "커피 인사이드",
-              "index": 34.2,
+              "index": 32.9,
               "volume": 160,
               "delta": 0
             },
@@ -1668,28 +1668,28 @@
             {
               "rank": 1,
               "name": "커피 아틀라스",
-              "index": 75,
+              "index": 76.3,
               "volume": 130,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "커피 로스팅",
-              "index": 51.8,
+              "index": 52.2,
               "volume": 590,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "커피 과학",
-              "index": 24.2,
+              "index": 25.7,
               "volume": 270,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "커피 인사이드",
-              "index": 18.6,
+              "index": 18.4,
               "volume": 160,
               "delta": 0
             },
@@ -1742,7 +1742,7 @@
             {
               "rank": 1,
               "name": "커피 아틀라스",
-              "index": 47.4,
+              "index": 47.3,
               "volume": 130,
               "delta": 0
             },
@@ -1836,44 +1836,44 @@
             {
               "rank": 3,
               "name": "탬퍼",
-              "index": 93.4,
+              "index": 61.6,
               "volume": 1450,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "넉박스",
-              "index": 91.8,
+              "index": 52.3,
               "volume": 1520,
               "delta": 0
             },
             {
               "rank": 5,
-              "name": "커피 온도계",
-              "index": 40,
-              "volume": 320,
-              "delta": 0
+              "name": "밀크저그",
+              "index": 8.1,
+              "volume": 540,
+              "delta": 1
             },
             {
               "rank": 6,
-              "name": "밀크저그",
-              "index": 16.4,
-              "volume": 540,
-              "delta": 0
-            },
-            {
-              "rank": 7,
               "name": "WDT 툴",
               "index": 0,
               "volume": 170,
-              "delta": 0
+              "delta": 1
             },
             {
-              "rank": 8,
+              "rank": 7,
               "name": "퍽 스크리너",
               "index": 0,
               "volume": 10,
-              "delta": 0
+              "delta": 1
+            },
+            {
+              "rank": 8,
+              "name": "커피 온도계",
+              "index": 0,
+              "volume": 320,
+              "delta": -3
             },
             {
               "rank": 9,
@@ -1896,49 +1896,49 @@
             {
               "rank": 1,
               "name": "디스트리뷰터",
-              "index": 73.3,
+              "index": 72.3,
               "volume": 2090,
               "delta": 0
             },
             {
               "rank": 2,
-              "name": "넉박스",
-              "index": 62,
-              "volume": 1520,
-              "delta": 0
+              "name": "탬퍼",
+              "index": 58.6,
+              "volume": 1450,
+              "delta": 1
             },
             {
               "rank": 3,
-              "name": "탬퍼",
-              "index": 61.7,
-              "volume": 1450,
-              "delta": 0
+              "name": "넉박스",
+              "index": 57.5,
+              "volume": 1520,
+              "delta": -1
             },
             {
               "rank": 4,
               "name": "샷글라스",
-              "index": 51.4,
+              "index": 49.3,
               "volume": 350,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "커피 온도계",
-              "index": 42,
+              "index": 43.8,
               "volume": 320,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "밀크저그",
-              "index": 17.9,
+              "index": 15.5,
               "volume": 540,
               "delta": 0
             },
             {
               "rank": 7,
               "name": "WDT 툴",
-              "index": 6.7,
+              "index": 5.8,
               "volume": 170,
               "delta": 0
             },
@@ -1970,14 +1970,14 @@
             {
               "rank": 1,
               "name": "디스트리뷰터",
-              "index": 68.7,
+              "index": 69.9,
               "volume": 2090,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "넉박스",
-              "index": 51.2,
+              "index": 51.7,
               "volume": 1520,
               "delta": 0
             },
@@ -1991,7 +1991,7 @@
             {
               "rank": 4,
               "name": "샷글라스",
-              "index": 48.3,
+              "index": 48.4,
               "volume": 350,
               "delta": 0
             },
@@ -2005,7 +2005,7 @@
             {
               "rank": 6,
               "name": "밀크저그",
-              "index": 17.7,
+              "index": 17.6,
               "volume": 540,
               "delta": 0
             },
@@ -2044,7 +2044,7 @@
             {
               "rank": 1,
               "name": "샷글라스",
-              "index": 44.6,
+              "index": 44.5,
               "volume": 350,
               "delta": 0
             },
@@ -2065,14 +2065,14 @@
             {
               "rank": 4,
               "name": "커피 온도계",
-              "index": 33.5,
+              "index": 33.4,
               "volume": 320,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "넉박스",
-              "index": 32.1,
+              "index": 32,
               "volume": 1520,
               "delta": 0
             },
@@ -2138,42 +2138,116 @@
             {
               "rank": 3,
               "name": "테라로사",
-              "index": 78.5,
+              "index": 59.4,
               "volume": 73800,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "나무사이로",
-              "index": 47.4,
+              "index": 50.1,
               "volume": 7570,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "리사르커피",
-              "index": 25.9,
+              "index": 26.1,
               "volume": 4980,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "어니언",
-              "index": 15.7,
+              "index": 14,
               "volume": 2620,
               "delta": 0
             },
             {
               "rank": 7,
               "name": "대림창고",
-              "index": 6.1,
+              "index": 9.7,
               "volume": 1450,
               "delta": 0
             },
             {
               "rank": 8,
               "name": "센터커피",
-              "index": 3.9,
+              "index": 3.3,
+              "volume": 4680,
+              "delta": 0
+            },
+            {
+              "rank": 9,
+              "name": "앤트러사이트",
+              "index": 2.4,
+              "volume": 4150,
+              "delta": 0
+            },
+            {
+              "rank": 10,
+              "name": "프릳츠커피컴퍼니",
+              "index": 0.3,
+              "volume": 170,
+              "delta": 0
+            }
+          ]
+        },
+        "weekly": {
+          "rows": [
+            {
+              "rank": 1,
+              "name": "커피리브레",
+              "index": 89.2,
+              "volume": 15530,
+              "delta": 0
+            },
+            {
+              "rank": 2,
+              "name": "모모스커피",
+              "index": 87.7,
+              "volume": 106900,
+              "delta": 0
+            },
+            {
+              "rank": 3,
+              "name": "테라로사",
+              "index": 77.1,
+              "volume": 73800,
+              "delta": 0
+            },
+            {
+              "rank": 4,
+              "name": "나무사이로",
+              "index": 46.9,
+              "volume": 7570,
+              "delta": 0
+            },
+            {
+              "rank": 5,
+              "name": "리사르커피",
+              "index": 25.3,
+              "volume": 4980,
+              "delta": 0
+            },
+            {
+              "rank": 6,
+              "name": "어니언",
+              "index": 15.1,
+              "volume": 2620,
+              "delta": 0
+            },
+            {
+              "rank": 7,
+              "name": "대림창고",
+              "index": 8.7,
+              "volume": 1450,
+              "delta": 0
+            },
+            {
+              "rank": 8,
+              "name": "센터커피",
+              "index": 3.8,
               "volume": 4680,
               "delta": 0
             },
@@ -2193,93 +2267,19 @@
             }
           ]
         },
-        "weekly": {
-          "rows": [
-            {
-              "rank": 1,
-              "name": "커피리브레",
-              "index": 83.2,
-              "volume": 15530,
-              "delta": 0
-            },
-            {
-              "rank": 2,
-              "name": "모모스커피",
-              "index": 80.8,
-              "volume": 106900,
-              "delta": 0
-            },
-            {
-              "rank": 3,
-              "name": "테라로사",
-              "index": 78.2,
-              "volume": 73800,
-              "delta": 0
-            },
-            {
-              "rank": 4,
-              "name": "나무사이로",
-              "index": 45.6,
-              "volume": 7570,
-              "delta": 0
-            },
-            {
-              "rank": 5,
-              "name": "리사르커피",
-              "index": 22.7,
-              "volume": 4980,
-              "delta": 0
-            },
-            {
-              "rank": 6,
-              "name": "어니언",
-              "index": 14.2,
-              "volume": 2620,
-              "delta": 0
-            },
-            {
-              "rank": 7,
-              "name": "대림창고",
-              "index": 7.6,
-              "volume": 1450,
-              "delta": 0
-            },
-            {
-              "rank": 8,
-              "name": "센터커피",
-              "index": 3.7,
-              "volume": 4680,
-              "delta": 0
-            },
-            {
-              "rank": 9,
-              "name": "앤트러사이트",
-              "index": 2.4,
-              "volume": 4150,
-              "delta": 0
-            },
-            {
-              "rank": 10,
-              "name": "프릳츠커피컴퍼니",
-              "index": 0.2,
-              "volume": 170,
-              "delta": 0
-            }
-          ]
-        },
         "monthly": {
           "rows": [
             {
               "rank": 1,
               "name": "커피리브레",
-              "index": 80.4,
+              "index": 81.3,
               "volume": 15530,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "모모스커피",
-              "index": 80.1,
+              "index": 80.3,
               "volume": 106900,
               "delta": 0
             },
@@ -2293,14 +2293,14 @@
             {
               "rank": 4,
               "name": "나무사이로",
-              "index": 40.3,
+              "index": 40.5,
               "volume": 7570,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "리사르커피",
-              "index": 25.1,
+              "index": 25.2,
               "volume": 4980,
               "delta": 0
             },
@@ -2314,14 +2314,14 @@
             {
               "rank": 7,
               "name": "대림창고",
-              "index": 7.5,
+              "index": 7.6,
               "volume": 1450,
               "delta": 0
             },
             {
               "rank": 8,
               "name": "센터커피",
-              "index": 3.6,
+              "index": 3.5,
               "volume": 4680,
               "delta": 0
             },
@@ -2440,56 +2440,56 @@
             {
               "rank": 3,
               "name": "투썸플레이스",
-              "index": 76.5,
+              "index": 84.9,
               "volume": 842800,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "메가커피",
-              "index": 72.1,
+              "index": 78.6,
               "volume": 886500,
               "delta": 0
             },
             {
               "rank": 5,
-              "name": "폴바셋",
-              "index": 47.9,
-              "volume": 113700,
-              "delta": 0
+              "name": "커피빈",
+              "index": 75.1,
+              "volume": 71700,
+              "delta": 2
             },
             {
               "rank": 6,
-              "name": "할리스",
-              "index": 36,
-              "volume": 64360,
-              "delta": 0
+              "name": "폴바셋",
+              "index": 43.4,
+              "volume": 113700,
+              "delta": -1
             },
             {
               "rank": 7,
-              "name": "커피빈",
-              "index": 27.8,
-              "volume": 71700,
-              "delta": 0
+              "name": "할리스",
+              "index": 30.5,
+              "volume": 64360,
+              "delta": -1
             },
             {
               "rank": 8,
               "name": "컴포즈커피",
-              "index": 22,
+              "index": 23.7,
               "volume": 298800,
               "delta": 0
             },
             {
               "rank": 9,
               "name": "던킨",
-              "index": 21.5,
+              "index": 18.2,
               "volume": 42610,
               "delta": 0
             },
             {
               "rank": 10,
               "name": "이디야커피",
-              "index": 4.9,
+              "index": 5.2,
               "volume": 59830,
               "delta": 0
             }
@@ -2500,21 +2500,21 @@
             {
               "rank": 1,
               "name": "빽다방",
-              "index": 88.3,
+              "index": 87,
               "volume": 272400,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "스타벅스",
-              "index": 66.5,
+              "index": 62.6,
               "volume": 1092400,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "투썸플레이스",
-              "index": 52.8,
+              "index": 49.5,
               "volume": 842800,
               "delta": 0
             },
@@ -2528,37 +2528,37 @@
             {
               "rank": 5,
               "name": "폴바셋",
-              "index": 33.5,
+              "index": 33.2,
               "volume": 113700,
               "delta": 0
             },
             {
               "rank": 6,
-              "name": "할리스",
-              "index": 23.4,
-              "volume": 64360,
-              "delta": 0
+              "name": "커피빈",
+              "index": 26,
+              "volume": 71700,
+              "delta": 1
             },
             {
               "rank": 7,
-              "name": "커피빈",
-              "index": 22.5,
-              "volume": 71700,
-              "delta": 0
+              "name": "할리스",
+              "index": 22.9,
+              "volume": 64360,
+              "delta": -1
             },
             {
               "rank": 8,
-              "name": "던킨",
-              "index": 15.2,
-              "volume": 42610,
-              "delta": 0
+              "name": "컴포즈커피",
+              "index": 13.9,
+              "volume": 298800,
+              "delta": 1
             },
             {
               "rank": 9,
-              "name": "컴포즈커피",
-              "index": 14.1,
-              "volume": 298800,
-              "delta": 0
+              "name": "던킨",
+              "index": 13.9,
+              "volume": 42610,
+              "delta": -1
             },
             {
               "rank": 10,
@@ -2574,42 +2574,42 @@
             {
               "rank": 1,
               "name": "빽다방",
-              "index": 82.9,
+              "index": 82.1,
               "volume": 272400,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "스타벅스",
-              "index": 54.4,
+              "index": 54.6,
               "volume": 1092400,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "메가커피",
-              "index": 44.9,
+              "index": 44.6,
               "volume": 886500,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "투썸플레이스",
-              "index": 42.5,
+              "index": 42.9,
               "volume": 842800,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "폴바셋",
-              "index": 32.7,
+              "index": 32.6,
               "volume": 113700,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "커피빈",
-              "index": 22.6,
+              "index": 23.7,
               "volume": 71700,
               "delta": 0
             },
@@ -2623,21 +2623,21 @@
             {
               "rank": 8,
               "name": "컴포즈커피",
-              "index": 15.1,
+              "index": 15,
               "volume": 298800,
               "delta": 0
             },
             {
               "rank": 9,
               "name": "던킨",
-              "index": 13.9,
+              "index": 14,
               "volume": 42610,
               "delta": 0
             },
             {
               "rank": 10,
               "name": "이디야커피",
-              "index": 2.7,
+              "index": 2.8,
               "volume": 59830,
               "delta": 0
             }
@@ -2690,7 +2690,7 @@
             {
               "rank": 7,
               "name": "커피빈",
-              "index": 4.4,
+              "index": 4.5,
               "volume": 71700,
               "delta": 0
             },
@@ -2734,64 +2734,64 @@
             },
             {
               "rank": 2,
-              "name": "성심당",
+              "name": "뚜레쥬르",
               "index": 100,
-              "volume": 278800,
-              "delta": 0
+              "volume": 346300,
+              "delta": 1
             },
             {
               "rank": 3,
-              "name": "뚜레쥬르",
-              "index": 91.8,
-              "volume": 346300,
-              "delta": 0
+              "name": "성심당",
+              "index": 98.9,
+              "volume": 278800,
+              "delta": -1
             },
             {
               "rank": 4,
               "name": "파리바게뜨",
-              "index": 75,
+              "index": 87.3,
               "volume": 44610,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "아우어베이커리",
-              "index": 53.1,
+              "index": 48.8,
               "volume": 18990,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "밀도",
-              "index": 31.4,
+              "index": 34.6,
               "volume": 12190,
               "delta": 0
             },
             {
               "rank": 7,
               "name": "오월의종",
-              "index": 12,
+              "index": 11.9,
               "volume": 4300,
               "delta": 0
             },
             {
               "rank": 8,
               "name": "이성당",
-              "index": 8,
+              "index": 8.4,
               "volume": 28070,
               "delta": 0
             },
             {
               "rank": 9,
               "name": "노티드",
-              "index": 4.4,
+              "index": 4.6,
               "volume": 15460,
               "delta": 0
             },
             {
               "rank": 10,
               "name": "런던베이글뮤지엄",
-              "index": 4,
+              "index": 4.4,
               "volume": 12380,
               "delta": 0
             }
@@ -2809,42 +2809,42 @@
             {
               "rank": 2,
               "name": "뚜레쥬르",
-              "index": 88.2,
+              "index": 87.8,
               "volume": 346300,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "도레도레",
-              "index": 60,
+              "index": 62.8,
               "volume": 37020,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "파리바게뜨",
-              "index": 51,
+              "index": 51.1,
               "volume": 44610,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "아우어베이커리",
-              "index": 34.9,
+              "index": 35.3,
               "volume": 18990,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "밀도",
-              "index": 20.8,
+              "index": 20.7,
               "volume": 12190,
               "delta": 0
             },
             {
               "rank": 7,
               "name": "오월의종",
-              "index": 7.9,
+              "index": 8.1,
               "volume": 4300,
               "delta": 0
             },
@@ -2865,7 +2865,7 @@
             {
               "rank": 10,
               "name": "런던베이글뮤지엄",
-              "index": 3.6,
+              "index": 3.7,
               "volume": 12380,
               "delta": 0
             }
@@ -2876,7 +2876,7 @@
             {
               "rank": 1,
               "name": "도레도레",
-              "index": 57.6,
+              "index": 58,
               "volume": 37020,
               "delta": 0
             },
@@ -2897,21 +2897,21 @@
             {
               "rank": 4,
               "name": "아우어베이커리",
-              "index": 30.2,
+              "index": 30.1,
               "volume": 18990,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "성심당",
-              "index": 28.5,
+              "index": 28.7,
               "volume": 278800,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "밀도",
-              "index": 19.5,
+              "index": 19.6,
               "volume": 12190,
               "delta": 0
             },
@@ -2957,7 +2957,7 @@
             {
               "rank": 2,
               "name": "파리바게뜨",
-              "index": 19.2,
+              "index": 19.1,
               "volume": 44610,
               "delta": 0
             },
@@ -2971,7 +2971,7 @@
             {
               "rank": 4,
               "name": "아우어베이커리",
-              "index": 11.7,
+              "index": 11.8,
               "volume": 18990,
               "delta": 0
             },
@@ -3044,37 +3044,37 @@
             {
               "rank": 3,
               "name": "전주연",
-              "index": 55.5,
+              "index": 38.6,
               "volume": 1010,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "신창호",
-              "index": 22.7,
+              "index": 30.1,
               "volume": 870,
               "delta": 0
             },
             {
               "rank": 5,
-              "name": "방현영",
-              "index": 4.2,
-              "volume": 210,
-              "delta": 0
+              "name": "박이추",
+              "index": 2.8,
+              "volume": 1220,
+              "delta": 1
             },
             {
               "rank": 6,
-              "name": "박이추",
-              "index": 1.4,
-              "volume": 1220,
-              "delta": 0
+              "name": "김사홍",
+              "index": 1.7,
+              "volume": 460,
+              "delta": 1
             },
             {
               "rank": 7,
-              "name": "김사홍",
-              "index": 0.7,
-              "volume": 460,
-              "delta": 0
+              "name": "방현영",
+              "index": 0,
+              "volume": 210,
+              "delta": -2
             },
             {
               "rank": 8,
@@ -3090,56 +3090,56 @@
             {
               "rank": 1,
               "name": "임정환",
-              "index": 81,
+              "index": 80.4,
               "volume": 5530,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "강훈",
-              "index": 70.2,
+              "index": 73.7,
               "volume": 45890,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "신창호",
-              "index": 20.5,
+              "index": 22.1,
               "volume": 870,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "전주연",
-              "index": 14.9,
+              "index": 18.2,
               "volume": 1010,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "방현영",
-              "index": 5.6,
+              "index": 3.6,
               "volume": 210,
               "delta": 0
             },
             {
               "rank": 6,
               "name": "서필훈",
-              "index": 3.3,
+              "index": 3.6,
               "volume": 70,
               "delta": 0
             },
             {
               "rank": 7,
               "name": "박이추",
-              "index": 1.7,
+              "index": 1.6,
               "volume": 1220,
               "delta": 0
             },
             {
               "rank": 8,
               "name": "김사홍",
-              "index": 0.6,
+              "index": 0.7,
               "volume": 460,
               "delta": 0
             }
@@ -3150,21 +3150,21 @@
             {
               "rank": 1,
               "name": "임정환",
-              "index": 59.9,
+              "index": 59.5,
               "volume": 5530,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "강훈",
-              "index": 36.4,
+              "index": 42,
               "volume": 45890,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "전주연",
-              "index": 10.4,
+              "index": 10.5,
               "volume": 1010,
               "delta": 0
             },
@@ -3192,14 +3192,14 @@
             {
               "rank": 7,
               "name": "박이추",
-              "index": 0.9,
+              "index": 1.1,
               "volume": 1220,
               "delta": 0
             },
             {
               "rank": 8,
               "name": "김사홍",
-              "index": 0.3,
+              "index": 0.4,
               "volume": 460,
               "delta": 0
             }
@@ -4102,7 +4102,7 @@
             {
               "rank": 1,
               "name": "Franke A600",
-              "index": 55.8,
+              "index": 56.5,
               "volume": 50,
               "delta": 0
             },
@@ -4860,7 +4860,7 @@
             {
               "rank": 1,
               "name": "Kaldi",
-              "index": 64.9,
+              "index": 67.3,
               "volume": 580,
               "delta": 0
             },
@@ -4934,7 +4934,7 @@
             {
               "rank": 1,
               "name": "Kaldi",
-              "index": 53.6,
+              "index": 54.1,
               "volume": 580,
               "delta": 0
             },
@@ -5015,7 +5015,7 @@
             {
               "rank": 2,
               "name": "Kaldi",
-              "index": 41,
+              "index": 40.9,
               "volume": 580,
               "delta": 0
             },
@@ -5161,17 +5161,17 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Giesen",
-              "index": 100,
-              "volume": 45,
-              "delta": 0
+              "name": "Union",
+              "index": 86.7,
+              "volume": 2850,
+              "delta": 1
             },
             {
               "rank": 2,
-              "name": "Union",
-              "index": 87.5,
-              "volume": 2850,
-              "delta": 0
+              "name": "Giesen",
+              "index": 0,
+              "volume": 45,
+              "delta": -1
             },
             {
               "rank": 3,
@@ -5243,7 +5243,7 @@
             {
               "rank": 2,
               "name": "Union",
-              "index": 66.2,
+              "index": 67.3,
               "volume": 2850,
               "delta": 0
             },
@@ -5310,7 +5310,7 @@
             {
               "rank": 1,
               "name": "Union",
-              "index": 47.3,
+              "index": 47.2,
               "volume": 2850,
               "delta": 0
             },
@@ -5324,7 +5324,7 @@
             {
               "rank": 3,
               "name": "Giesen",
-              "index": 28.3,
+              "index": 28.4,
               "volume": 45,
               "delta": 0
             },
@@ -5471,7 +5471,7 @@
             {
               "rank": 2,
               "name": "DF64",
-              "index": 77.5,
+              "index": 78,
               "volume": 640,
               "delta": 0
             },
@@ -5545,7 +5545,7 @@
             {
               "rank": 2,
               "name": "DF64",
-              "index": 59.6,
+              "index": 59.7,
               "volume": 640,
               "delta": 0
             },
@@ -5691,59 +5691,59 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Saeco",
-              "index": 100,
-              "volume": 140,
-              "delta": 0
-            },
-            {
-              "rank": 2,
               "name": "Smeg",
               "index": 100,
               "volume": 1750,
-              "delta": 0
+              "delta": 1
+            },
+            {
+              "rank": 2,
+              "name": "Nespresso",
+              "index": 20.9,
+              "volume": 680,
+              "delta": 1
             },
             {
               "rank": 3,
-              "name": "Nespresso",
-              "index": 27.6,
-              "volume": 680,
-              "delta": 0
+              "name": "Jura",
+              "index": 16.4,
+              "volume": 390,
+              "delta": 1
             },
             {
               "rank": 4,
-              "name": "Jura",
-              "index": 13.2,
-              "volume": 390,
-              "delta": 0
-            },
-            {
-              "rank": 5,
               "name": "De'Longhi Magnifica",
               "index": 0,
               "volume": 10,
-              "delta": 0
+              "delta": 1
             },
             {
-              "rank": 6,
+              "rank": 5,
               "name": "Breville Barista Express",
               "index": 0,
               "volume": 10,
-              "delta": 0
+              "delta": 1
             },
             {
-              "rank": 7,
+              "rank": 6,
               "name": "Philips LatteGo",
               "index": 0,
               "volume": 10,
-              "delta": 0
+              "delta": 1
             },
             {
-              "rank": 8,
+              "rank": 7,
               "name": "지멜코스타",
               "index": 0,
               "volume": 10,
-              "delta": 0
+              "delta": 1
+            },
+            {
+              "rank": 8,
+              "name": "Saeco",
+              "index": 0,
+              "volume": 140,
+              "delta": -7
             },
             {
               "rank": 9,
@@ -5766,7 +5766,7 @@
             {
               "rank": 1,
               "name": "Smeg",
-              "index": 67.1,
+              "index": 71.2,
               "volume": 1750,
               "delta": 0
             },
@@ -5780,14 +5780,14 @@
             {
               "rank": 3,
               "name": "Nespresso",
-              "index": 27.5,
+              "index": 23.9,
               "volume": 680,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "Jura",
-              "index": 10.4,
+              "index": 11.1,
               "volume": 390,
               "delta": 0
             },
@@ -5840,7 +5840,7 @@
             {
               "rank": 1,
               "name": "Smeg",
-              "index": 70.4,
+              "index": 70.7,
               "volume": 1750,
               "delta": 0
             },
@@ -5854,14 +5854,14 @@
             {
               "rank": 3,
               "name": "Nespresso",
-              "index": 24.7,
+              "index": 24.4,
               "volume": 680,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "Jura",
-              "index": 15.4,
+              "index": 15.3,
               "volume": 390,
               "delta": 0
             },
@@ -6007,52 +6007,52 @@
             },
             {
               "rank": 3,
-              "name": "클레버 드리퍼",
-              "index": 34.6,
-              "volume": 770,
-              "delta": 0
+              "name": "블루보틀 드리퍼",
+              "index": 23.1,
+              "volume": 640,
+              "delta": 2
             },
             {
               "rank": 4,
-              "name": "칼리타 웨이브 드리퍼",
-              "index": 16.9,
-              "volume": 320,
-              "delta": 0
+              "name": "클레버 드리퍼",
+              "index": 19.2,
+              "volume": 770,
+              "delta": -1
             },
             {
               "rank": 5,
-              "name": "블루보틀 드리퍼",
-              "index": 15.4,
-              "volume": 640,
-              "delta": 0
+              "name": "케맥스 드리퍼",
+              "index": 13.2,
+              "volume": 250,
+              "delta": 3
             },
             {
               "rank": 6,
               "name": "고노 드리퍼",
-              "index": 11.7,
+              "index": 11.8,
               "volume": 330,
               "delta": 0
             },
             {
               "rank": 7,
-              "name": "하리오 스위치 드리퍼",
-              "index": 11.5,
-              "volume": 300,
-              "delta": 0
+              "name": "하리오 V60 드리퍼",
+              "index": 8.8,
+              "volume": 400,
+              "delta": 2
             },
             {
               "rank": 8,
-              "name": "케맥스 드리퍼",
-              "index": 10.4,
-              "volume": 250,
-              "delta": 0
+              "name": "칼리타 웨이브 드리퍼",
+              "index": 7.4,
+              "volume": 320,
+              "delta": -4
             },
             {
               "rank": 9,
-              "name": "하리오 V60 드리퍼",
-              "index": 6.5,
-              "volume": 400,
-              "delta": 0
+              "name": "하리오 스위치 드리퍼",
+              "index": 0,
+              "volume": 300,
+              "delta": -2
             },
             {
               "rank": 10,
@@ -6075,56 +6075,56 @@
             {
               "rank": 2,
               "name": "오리가미 드리퍼",
-              "index": 76.2,
+              "index": 73.4,
               "volume": 2440,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "클레버 드리퍼",
-              "index": 18,
+              "index": 19.5,
               "volume": 770,
               "delta": 0
             },
             {
               "rank": 4,
               "name": "블루보틀 드리퍼",
-              "index": 16.6,
+              "index": 17.7,
               "volume": 640,
               "delta": 0
             },
             {
               "rank": 5,
               "name": "칼리타 웨이브 드리퍼",
-              "index": 10.1,
+              "index": 8.9,
               "volume": 320,
               "delta": 0
             },
             {
               "rank": 6,
-              "name": "하리오 V60 드리퍼",
-              "index": 8.6,
-              "volume": 400,
-              "delta": 0
+              "name": "하리오 스위치 드리퍼",
+              "index": 8.7,
+              "volume": 300,
+              "delta": 1
             },
             {
               "rank": 7,
-              "name": "하리오 스위치 드리퍼",
-              "index": 8.6,
-              "volume": 300,
-              "delta": 0
+              "name": "하리오 V60 드리퍼",
+              "index": 8.1,
+              "volume": 400,
+              "delta": -1
             },
             {
               "rank": 8,
               "name": "고노 드리퍼",
-              "index": 8.1,
+              "index": 7.9,
               "volume": 330,
               "delta": 0
             },
             {
               "rank": 9,
               "name": "케맥스 드리퍼",
-              "index": 7.6,
+              "index": 7.9,
               "volume": 250,
               "delta": 0
             },
@@ -6142,21 +6142,21 @@
             {
               "rank": 1,
               "name": "오리가미 드리퍼",
-              "index": 72.2,
+              "index": 71.8,
               "volume": 2440,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "오레아 드리퍼",
-              "index": 61.7,
+              "index": 62.4,
               "volume": 2770,
               "delta": 0
             },
             {
               "rank": 3,
               "name": "클레버 드리퍼",
-              "index": 15.1,
+              "index": 15.3,
               "volume": 770,
               "delta": 0
             },
@@ -6170,35 +6170,35 @@
             {
               "rank": 5,
               "name": "하리오 V60 드리퍼",
-              "index": 12.4,
+              "index": 12.3,
               "volume": 400,
               "delta": 0
             },
             {
               "rank": 6,
-              "name": "칼리타 웨이브 드리퍼",
-              "index": 8.6,
-              "volume": 320,
-              "delta": 0
+              "name": "고노 드리퍼",
+              "index": 8.5,
+              "volume": 330,
+              "delta": 1
             },
             {
               "rank": 7,
-              "name": "고노 드리퍼",
-              "index": 8.6,
-              "volume": 330,
-              "delta": 0
+              "name": "칼리타 웨이브 드리퍼",
+              "index": 8.4,
+              "volume": 320,
+              "delta": -1
             },
             {
               "rank": 8,
               "name": "케맥스 드리퍼",
-              "index": 7.2,
+              "index": 7.3,
               "volume": 250,
               "delta": 0
             },
             {
               "rank": 9,
               "name": "하리오 스위치 드리퍼",
-              "index": 6.7,
+              "index": 6.8,
               "volume": 300,
               "delta": 0
             },
@@ -6223,7 +6223,7 @@
             {
               "rank": 2,
               "name": "오레아 드리퍼",
-              "index": 18,
+              "index": 18.1,
               "volume": 2770,
               "delta": 0
             },
@@ -6907,7 +6907,7 @@
             {
               "rank": 2,
               "name": "Russell Hobbs",
-              "index": 21.5,
+              "index": 12.1,
               "volume": 400,
               "delta": 0
             },
@@ -6974,14 +6974,14 @@
             {
               "rank": 1,
               "name": "Braun",
-              "index": 38.3,
+              "index": 35.3,
               "volume": 3640,
               "delta": 0
             },
             {
               "rank": 2,
               "name": "Russell Hobbs",
-              "index": 4.1,
+              "index": 5.2,
               "volume": 400,
               "delta": 0
             },
@@ -7048,7 +7048,7 @@
             {
               "rank": 1,
               "name": "Braun",
-              "index": 25.7,
+              "index": 25.9,
               "volume": 3640,
               "delta": 0
             },

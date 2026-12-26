@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:02:19.647Z",
+  "generatedAt": "2026-12-26T07:36:08.047Z",
   "category": {
     "title": "인기검색어 · 자동발견",
     "sub": "AUTO-DISCOVERED (SearchAd 발견 + DataLab 기간별 트렌드)",
@@ -14,177 +14,177 @@
           },
           {
             "rank": 2,
-            "name": "원두",
+            "name": "하이오커피",
             "index": 100,
-            "delta": 0
+            "delta": 24
           },
           {
             "rank": 3,
             "name": "필립스커피머신",
             "index": 100,
-            "delta": 23
+            "delta": 0
           },
           {
             "rank": 4,
-            "name": "원두커피",
+            "name": "대구카페",
             "index": 100,
-            "delta": 0
+            "delta": 19
           },
           {
             "rank": 5,
-            "name": "디카페인커피",
+            "name": "전동그라인더",
             "index": 100,
-            "delta": 24
+            "delta": 10
           },
           {
             "rank": 6,
-            "name": "아라비카커피",
+            "name": "커피드리퍼",
             "index": 100,
-            "delta": 0
+            "delta": 10
           },
           {
             "rank": 7,
-            "name": "전자동커피머신",
+            "name": "커피맛집",
             "index": 100,
-            "delta": 0
+            "delta": 1
           },
           {
             "rank": 8,
-            "name": "커피맛집",
+            "name": "커피캡슐",
             "index": 100,
-            "delta": 0
+            "delta": 9
           },
           {
             "rank": 9,
-            "name": "드립백",
-            "index": 100,
-            "delta": 0
+            "name": "토피넛라떼",
+            "index": 95.6,
+            "delta": 3
           },
           {
             "rank": 10,
-            "name": "에스프레소",
-            "index": 99.6,
+            "name": "커스텀커피",
+            "index": 91.1,
             "delta": 0
           },
           {
             "rank": 11,
-            "name": "유라커피머신",
-            "index": 99.2,
-            "delta": 0
+            "name": "디카페인커피",
+            "index": 90.2,
+            "delta": -6
           },
           {
             "rank": 12,
-            "name": "토피넛라떼",
-            "index": 98.3,
-            "delta": 0
+            "name": "그라인더",
+            "index": 89.3,
+            "delta": 10
           },
           {
             "rank": 13,
-            "name": "맥심믹스커피",
-            "index": 96,
-            "delta": 0
+            "name": "아라비카커피",
+            "index": 88.9,
+            "delta": -7
           },
           {
             "rank": 14,
-            "name": "디카페인원두",
-            "index": 95.6,
-            "delta": 0
+            "name": "에스프레소머신",
+            "index": 88.9,
+            "delta": 6
           },
           {
             "rank": 15,
-            "name": "전동그라인더",
-            "index": 95.5,
-            "delta": 15
+            "name": "스타벅스커피",
+            "index": 88.2,
+            "delta": 4
           },
           {
             "rank": 16,
-            "name": "커피드리퍼",
-            "index": 93.7,
-            "delta": -1
+            "name": "디카페인원두",
+            "index": 87.3,
+            "delta": -2
           },
           {
             "rank": 17,
-            "name": "커피캡슐",
-            "index": 93.2,
-            "delta": -1
+            "name": "라떼",
+            "index": 85.7,
+            "delta": 1
           },
           {
             "rank": 18,
-            "name": "라떼",
-            "index": 92.4,
-            "delta": -1
+            "name": "드립커피",
+            "index": 82.7,
+            "delta": 11
           },
           {
             "rank": 19,
-            "name": "스타벅스커피",
-            "index": 92.1,
-            "delta": 0
+            "name": "전자동커피머신",
+            "index": 81.1,
+            "delta": -12
           },
           {
             "rank": 20,
-            "name": "에스프레소머신",
-            "index": 87.1,
-            "delta": -2
-          },
-          {
-            "rank": 21,
-            "name": "드립백커피",
-            "index": 85.4,
-            "delta": -2
-          },
-          {
-            "rank": 22,
-            "name": "그라인더",
-            "index": 78,
-            "delta": -19
-          },
-          {
-            "rank": 23,
-            "name": "대구카페",
-            "index": 76.9,
-            "delta": -18
-          },
-          {
-            "rank": 24,
-            "name": "가정용커피머신",
-            "index": 71.6,
-            "delta": -1
-          },
-          {
-            "rank": 25,
-            "name": "포션커피",
-            "index": 71.2,
-            "delta": -1
-          },
-          {
-            "rank": 26,
-            "name": "하이오커피",
-            "index": 70.6,
-            "delta": -1
-          },
-          {
-            "rank": 27,
-            "name": "커피메이커",
-            "index": 69.5,
+            "name": "일리커피머신",
+            "index": 80,
             "delta": 0
           },
           {
+            "rank": 21,
+            "name": "캡슐커피머신",
+            "index": 79.9,
+            "delta": 0
+          },
+          {
+            "rank": 22,
+            "name": "포션커피",
+            "index": 76.9,
+            "delta": 3
+          },
+          {
+            "rank": 23,
+            "name": "가정용커피머신",
+            "index": 70.7,
+            "delta": 1
+          },
+          {
+            "rank": 24,
+            "name": "드립백커피",
+            "index": 66.7,
+            "delta": -3
+          },
+          {
+            "rank": 25,
+            "name": "커피원두",
+            "index": 66,
+            "delta": 0
+          },
+          {
+            "rank": 26,
+            "name": "브런치카페",
+            "index": 65.9,
+            "delta": 0
+          },
+          {
+            "rank": 27,
+            "name": "드립백",
+            "index": 65.6,
+            "delta": -18
+          },
+          {
             "rank": 28,
-            "name": "커피그라인더",
-            "index": 61.2,
+            "name": "커피메이커",
+            "index": 63.6,
             "delta": -1
           },
           {
             "rank": 29,
-            "name": "드립커피",
-            "index": 60.1,
-            "delta": -9
+            "name": "대형카페",
+            "index": 63.3,
+            "delta": 0
           },
           {
             "rank": 30,
-            "name": "바리스타자격증",
-            "index": 59.7,
-            "delta": -9
+            "name": "원두커피",
+            "index": 61.5,
+            "delta": -26
           }
         ]
       },
@@ -193,182 +193,182 @@
           {
             "rank": 1,
             "name": "라떼",
-            "index": 85.5,
-            "delta": 1
+            "index": 84.2,
+            "delta": 0
           },
           {
             "rank": 2,
-            "name": "그라인더",
-            "index": 85.4,
-            "delta": -1
+            "name": "커피캡슐",
+            "index": 83.3,
+            "delta": 3
           },
           {
             "rank": 3,
-            "name": "드립백",
-            "index": 82.2,
-            "delta": 0
+            "name": "그라인더",
+            "index": 83.3,
+            "delta": -1
           },
           {
             "rank": 4,
-            "name": "원두커피",
-            "index": 82.1,
-            "delta": 0
+            "name": "커피",
+            "index": 80.3,
+            "delta": 2
           },
           {
             "rank": 5,
-            "name": "커피캡슐",
-            "index": 80.5,
-            "delta": 1
+            "name": "드립백",
+            "index": 80.2,
+            "delta": -2
           },
           {
             "rank": 6,
-            "name": "커피",
-            "index": 77.6,
-            "delta": 1
+            "name": "필립스커피머신",
+            "index": 76.6,
+            "delta": 2
           },
           {
             "rank": 7,
             "name": "디카페인원두",
-            "index": 74.3,
-            "delta": 1
+            "index": 75,
+            "delta": 0
           },
           {
             "rank": 8,
-            "name": "필립스커피머신",
-            "index": 74.3,
-            "delta": 0
+            "name": "커피드리퍼",
+            "index": 74.8,
+            "delta": 1
           },
           {
             "rank": 9,
-            "name": "커피드리퍼",
-            "index": 72.9,
-            "delta": 0
+            "name": "에스프레소머신",
+            "index": 73.9,
+            "delta": 1
           },
           {
             "rank": 10,
-            "name": "에스프레소머신",
-            "index": 71.9,
-            "delta": 0
+            "name": "전자동커피머신",
+            "index": 71.1,
+            "delta": 1
           },
           {
             "rank": 11,
-            "name": "전자동커피머신",
-            "index": 71.3,
-            "delta": 0
+            "name": "아라비카커피",
+            "index": 69.1,
+            "delta": 2
           },
           {
             "rank": 12,
             "name": "원두",
-            "index": 68.6,
-            "delta": 1
+            "index": 67.1,
+            "delta": 0
           },
           {
             "rank": 13,
-            "name": "아라비카커피",
-            "index": 68.6,
-            "delta": 1
+            "name": "포션커피",
+            "index": 66.7,
+            "delta": 2
           },
           {
             "rank": 14,
             "name": "하이오커피",
-            "index": 67.3,
-            "delta": 1
+            "index": 66.3,
+            "delta": 0
           },
           {
             "rank": 15,
-            "name": "포션커피",
-            "index": 66.5,
+            "name": "드립커피",
+            "index": 66.1,
             "delta": 1
           },
           {
             "rank": 16,
-            "name": "드립커피",
-            "index": 65.5,
-            "delta": -4
+            "name": "원두커피",
+            "index": 65.6,
+            "delta": -12
           },
           {
             "rank": 17,
-            "name": "전동그라인더",
-            "index": 64.5,
-            "delta": 2
+            "name": "가정용커피머신",
+            "index": 64.2,
+            "delta": 4
           },
           {
             "rank": 18,
-            "name": "커피맛집",
-            "index": 63.3,
-            "delta": 2
+            "name": "일리커피머신",
+            "index": 63.2,
+            "delta": 7
           },
           {
             "rank": 19,
-            "name": "드립백커피",
-            "index": 63.2,
-            "delta": 2
+            "name": "전동그라인더",
+            "index": 62.9,
+            "delta": -2
           },
           {
             "rank": 20,
             "name": "캡슐커피머신",
-            "index": 62.6,
-            "delta": 2
+            "index": 62.8,
+            "delta": 0
           },
           {
             "rank": 21,
-            "name": "가정용커피머신",
-            "index": 62.5,
-            "delta": 2
+            "name": "커피맛집",
+            "index": 61.4,
+            "delta": -3
           },
           {
             "rank": 22,
-            "name": "에스프레소",
-            "index": 62.2,
-            "delta": 2
+            "name": "바리스타자격증",
+            "index": 59.1,
+            "delta": 1
           },
           {
             "rank": 23,
-            "name": "바리스타자격증",
-            "index": 62.1,
-            "delta": -6
+            "name": "드립백커피",
+            "index": 55.7,
+            "delta": -4
           },
           {
             "rank": 24,
-            "name": "맥심믹스커피",
-            "index": 61.9,
-            "delta": 1
+            "name": "커스텀커피",
+            "index": 54.9,
+            "delta": 6
           },
           {
             "rank": 25,
-            "name": "일리커피머신",
-            "index": 61.6,
-            "delta": -7
+            "name": "커피원두",
+            "index": 54.2,
+            "delta": 4
           },
           {
             "rank": 26,
-            "name": "유라커피머신",
-            "index": 60.8,
-            "delta": 1
+            "name": "에스프레소",
+            "index": 53.2,
+            "delta": -4
           },
           {
             "rank": 27,
-            "name": "캡슐커피",
-            "index": 58.1,
-            "delta": 1
+            "name": "대구카페",
+            "index": 52.9,
+            "delta": 0
           },
           {
             "rank": 28,
-            "name": "커피그라인더",
-            "index": 56.3,
-            "delta": 1
+            "name": "유라커피머신",
+            "index": 51.7,
+            "delta": -2
           },
           {
             "rank": 29,
-            "name": "커피원두",
-            "index": 55,
-            "delta": 1
+            "name": "맥심믹스커피",
+            "index": 49.6,
+            "delta": -5
           },
           {
             "rank": 30,
-            "name": "커스텀커피",
-            "index": 54.1,
-            "delta": -25
+            "name": "캡슐커피",
+            "index": 46.8,
+            "delta": -3
           }
         ]
       },
@@ -377,181 +377,181 @@
           {
             "rank": 1,
             "name": "필립스커피머신",
-            "index": 78.4,
+            "index": 78.3,
             "delta": 0
           },
           {
             "rank": 2,
-            "name": "바리스타자격증",
+            "name": "그라인더",
             "index": 69.3,
-            "delta": 0
+            "delta": 1
           },
           {
             "rank": 3,
-            "name": "그라인더",
-            "index": 68.8,
-            "delta": 0
+            "name": "바리스타자격증",
+            "index": 68.1,
+            "delta": -1
           },
           {
             "rank": 4,
             "name": "일리커피머신",
-            "index": 66.8,
+            "index": 66.6,
             "delta": 0
           },
           {
             "rank": 5,
-            "name": "원두커피",
-            "index": 65.6,
-            "delta": 0
+            "name": "에스프레소머신",
+            "index": 63.1,
+            "delta": 1
           },
           {
             "rank": 6,
-            "name": "에스프레소머신",
-            "index": 63.3,
-            "delta": 0
-          },
-          {
-            "rank": 7,
-            "name": "에스프레소",
-            "index": 61.9,
-            "delta": 0
-          },
-          {
-            "rank": 8,
-            "name": "맥심믹스커피",
-            "index": 61.8,
-            "delta": 0
-          },
-          {
-            "rank": 9,
-            "name": "드립백커피",
-            "index": 61,
-            "delta": 0
-          },
-          {
-            "rank": 10,
             "name": "아라비카커피",
-            "index": 60.7,
-            "delta": 0
-          },
-          {
-            "rank": 11,
-            "name": "디카페인원두",
-            "index": 59.5,
-            "delta": 0
-          },
-          {
-            "rank": 12,
-            "name": "드립커피",
-            "index": 59.5,
-            "delta": 0
-          },
-          {
-            "rank": 13,
-            "name": "드립백",
-            "index": 59,
-            "delta": 0
-          },
-          {
-            "rank": 14,
-            "name": "전자동커피머신",
-            "index": 58.5,
-            "delta": 0
-          },
-          {
-            "rank": 15,
-            "name": "유라커피머신",
-            "index": 58.3,
-            "delta": 0
-          },
-          {
-            "rank": 16,
-            "name": "커피믹스",
-            "index": 58.1,
-            "delta": 0
-          },
-          {
-            "rank": 17,
-            "name": "커피맛집",
-            "index": 58,
-            "delta": 0
-          },
-          {
-            "rank": 18,
-            "name": "커피그라인더",
-            "index": 57.7,
-            "delta": 0
-          },
-          {
-            "rank": 19,
-            "name": "가정용커피머신",
-            "index": 57.5,
-            "delta": 0
-          },
-          {
-            "rank": 20,
-            "name": "캡슐커피",
-            "index": 57,
-            "delta": 0
-          },
-          {
-            "rank": 21,
-            "name": "커피드리퍼",
-            "index": 56.9,
-            "delta": 0
-          },
-          {
-            "rank": 22,
-            "name": "라떼",
-            "index": 56.5,
-            "delta": 0
-          },
-          {
-            "rank": 23,
-            "name": "커피캡슐",
-            "index": 54.3,
-            "delta": 0
-          },
-          {
-            "rank": 24,
-            "name": "포션커피",
-            "index": 53,
-            "delta": 0
-          },
-          {
-            "rank": 25,
-            "name": "대구카페",
-            "index": 47.9,
+            "index": 60.4,
             "delta": 4
           },
           {
-            "rank": 26,
+            "rank": 7,
+            "name": "드립커피",
+            "index": 59.7,
+            "delta": 5
+          },
+          {
+            "rank": 8,
+            "name": "디카페인원두",
+            "index": 59.4,
+            "delta": 3
+          },
+          {
+            "rank": 9,
+            "name": "전자동커피머신",
+            "index": 58.3,
+            "delta": 5
+          },
+          {
+            "rank": 10,
+            "name": "드립백",
+            "index": 58.2,
+            "delta": 3
+          },
+          {
+            "rank": 11,
+            "name": "커피드리퍼",
+            "index": 56.9,
+            "delta": 10
+          },
+          {
+            "rank": 12,
+            "name": "가정용커피머신",
+            "index": 56.9,
+            "delta": 7
+          },
+          {
+            "rank": 13,
+            "name": "라떼",
+            "index": 56.3,
+            "delta": 9
+          },
+          {
+            "rank": 14,
+            "name": "에스프레소",
+            "index": 55.7,
+            "delta": -7
+          },
+          {
+            "rank": 15,
+            "name": "드립백커피",
+            "index": 55.4,
+            "delta": -6
+          },
+          {
+            "rank": 16,
+            "name": "맥심믹스커피",
+            "index": 55.1,
+            "delta": -8
+          },
+          {
+            "rank": 17,
+            "name": "커피캡슐",
+            "index": 54.7,
+            "delta": 6
+          },
+          {
+            "rank": 18,
+            "name": "커피맛집",
+            "index": 54.2,
+            "delta": -1
+          },
+          {
+            "rank": 19,
+            "name": "원두커피",
+            "index": 53.4,
+            "delta": -14
+          },
+          {
+            "rank": 20,
+            "name": "포션커피",
+            "index": 52.7,
+            "delta": 4
+          },
+          {
+            "rank": 21,
+            "name": "유라커피머신",
+            "index": 52.4,
+            "delta": -6
+          },
+          {
+            "rank": 22,
+            "name": "커피그라인더",
+            "index": 46.5,
+            "delta": -4
+          },
+          {
+            "rank": 23,
+            "name": "커피믹스",
+            "index": 46,
+            "delta": -7
+          },
+          {
+            "rank": 24,
             "name": "커피",
-            "index": 45.2,
-            "delta": 0
+            "index": 45.6,
+            "delta": 2
+          },
+          {
+            "rank": 25,
+            "name": "캡슐커피",
+            "index": 45.5,
+            "delta": -5
+          },
+          {
+            "rank": 26,
+            "name": "대구카페",
+            "index": 41,
+            "delta": -1
           },
           {
             "rank": 27,
             "name": "커피메이커",
-            "index": 40,
+            "index": 39.9,
             "delta": 0
           },
           {
             "rank": 28,
             "name": "커피머신",
-            "index": 29.8,
+            "index": 29.7,
             "delta": 0
           },
           {
             "rank": 29,
             "name": "토피넛라떼",
-            "index": 27.8,
-            "delta": -4
+            "index": 27.6,
+            "delta": 0
           },
           {
             "rank": 30,
             "name": "디카페인커피",
-            "index": 25.3,
+            "index": 25.2,
             "delta": 0
           }
         ]
@@ -561,55 +561,55 @@
           {
             "rank": 1,
             "name": "커피맛집",
-            "index": 45.9,
-            "delta": 1
+            "index": 45.8,
+            "delta": 0
           },
           {
             "rank": 2,
             "name": "전자동커피머신",
-            "index": 43.8,
-            "delta": 1
+            "index": 43.7,
+            "delta": 0
           },
           {
             "rank": 3,
             "name": "디카페인원두",
             "index": 42.6,
-            "delta": 1
+            "delta": 0
           },
           {
             "rank": 4,
             "name": "커피믹스",
-            "index": 42,
-            "delta": 1
+            "index": 41.9,
+            "delta": 0
           },
           {
             "rank": 5,
             "name": "드립백커피",
             "index": 40.3,
-            "delta": 1
+            "delta": 0
           },
           {
             "rank": 6,
             "name": "아라비카커피",
             "index": 40.2,
-            "delta": 1
+            "delta": 0
           },
           {
             "rank": 7,
             "name": "커피드리퍼",
             "index": 40,
-            "delta": 1
+            "delta": 0
           },
           {
             "rank": 8,
             "name": "에스프레소머신",
             "index": 40,
-            "delta": 1
+            "delta": 0
           },
           {
             "rank": 9,
             "name": "필립스커피머신",
-            "index": 38,
+            "index": 37.9,
             "delta": 0
           },
           {
@@ -633,92 +633,92 @@
           {
             "rank": 13,
             "name": "드립백",
-            "index": 33.3,
+            "index": 33.2,
             "delta": 0
           },
           {
             "rank": 14,
             "name": "일리커피머신",
-            "index": 32.4,
+            "index": 32.3,
             "delta": 0
           },
           {
             "rank": 15,
             "name": "라떼",
-            "index": 30.2,
+            "index": 30.1,
             "delta": 0
           },
           {
             "rank": 16,
-            "name": "대구카페",
+            "name": "바리스타자격증",
             "index": 29.8,
-            "delta": 0
+            "delta": 1
           },
           {
             "rank": 17,
-            "name": "바리스타자격증",
+            "name": "대구카페",
             "index": 29.8,
             "delta": -1
           },
           {
             "rank": 18,
             "name": "원두커피",
-            "index": 29.2,
-            "delta": -1
+            "index": 29.3,
+            "delta": 0
           },
           {
             "rank": 19,
             "name": "캡슐커피",
             "index": 28.9,
-            "delta": -1
+            "delta": 0
           },
           {
             "rank": 20,
             "name": "가정용커피머신",
             "index": 28.2,
-            "delta": -1
+            "delta": 0
           },
           {
             "rank": 21,
             "name": "포션커피",
-            "index": 28.1,
-            "delta": -1
+            "index": 28.2,
+            "delta": 0
           },
           {
             "rank": 22,
             "name": "커피캡슐",
             "index": 27.9,
-            "delta": -1
+            "delta": 0
           },
           {
             "rank": 23,
             "name": "드립커피",
             "index": 27.5,
-            "delta": -1
+            "delta": 0
           },
           {
             "rank": 24,
             "name": "그라인더",
             "index": 26.9,
-            "delta": -1
+            "delta": 0
           },
           {
             "rank": 25,
             "name": "맥심믹스커피",
-            "index": 23.8,
-            "delta": -1
+            "index": 23.9,
+            "delta": 0
           },
           {
             "rank": 26,
             "name": "커피",
             "index": 15.8,
-            "delta": -1
+            "delta": 0
           },
           {
             "rank": 27,
             "name": "커피메이커",
             "index": 14.4,
-            "delta": -1
+            "delta": 0
           },
           {
             "rank": 28,
@@ -729,7 +729,7 @@
           {
             "rank": 29,
             "name": "전동그라인더",
-            "index": 12.6,
+            "index": 12.5,
             "delta": 0
           },
           {
